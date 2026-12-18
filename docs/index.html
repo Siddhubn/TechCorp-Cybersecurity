@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechCorp-Cybersecurity — Workshop site for ethical hacking demos</title>
+  <meta name="description" content="Static TechCorp demo site with an employee portal login and dummy sensitive pages for cybersecurity workshop labs with tools like Burp Suite.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://siddhubn.github.io/TechCorp-Cybersecurity/">
+  <meta property="og:title" content="TechCorp-Cybersecurity">
+  <meta property="og:description" content="Static TechCorp demo site with an employee portal login and dummy sensitive pages for cybersecurity workshop labs with tools like Burp Suite.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddhubn.github.io/TechCorp-Cybersecurity/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#content">TechCorp-Cybersecurity</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#used">Where it's used</a></li>
+          <li><a href="#run">Run locally</a></li>
+          <li><a href="#stack">Tech stack</a></li>
+          <li><a href="#future">Future scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="content">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">HTML · CSS · JavaScript</p>
+          <h1 id="content" tabindex="-1">TechCorp-Cybersecurity</h1>
+          <p class="tagline">A static TechCorp website used in workshops to practice ethical hacking against a fake company site.</p>
+          <ul class="badges" aria-label="Technologies">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Burp Suite</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-github" href="https://github.com/Siddhubn/TechCorp-Cybersecurity">View on GitHub</a>
+            <a class="btn btn-live" href="app/">Live Preview</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <svg class="mark" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <rect x="28" y="36" width="104" height="88" stroke="#ffffff" stroke-width="3"/>
+            <path d="M28 56h104" stroke="#e10600" stroke-width="3"/>
+            <circle cx="44" cy="46" r="4" fill="#e10600"/>
+            <circle cx="58" cy="46" r="4" fill="#ffffff"/>
+            <circle cx="72" cy="46" r="4" fill="#ffffff"/>
+            <rect x="44" y="72" width="48" height="8" fill="#ffffff"/>
+            <rect x="44" y="88" width="72" height="6" fill="#a3a3a3"/>
+            <rect x="44" y="100" width="56" height="6" fill="#a3a3a3"/>
+            <rect x="100" y="112" width="32" height="12" fill="#e10600"/>
+          </svg>
+          <dl class="aside-facts">
+            <div>
+              <dt>Site root</dt>
+              <dd><code>techcorp/</code></dd>
+            </div>
+            <div>
+              <dt>Portal</dt>
+              <dd>Employee login form</dd>
+            </div>
+            <div>
+              <dt>Purpose</dt>
+              <dd>Workshop lab target</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="what-heading">What it is</h2>
+        </div>
+        <div class="prose">
+          <p>TechCorp-Cybersecurity is a small static website that pretends to be a company called TechCorp. It was built for a cybersecurity workshop so students can practice ethical hacking ideas such as brute-forcing against a safe, local target.</p>
+          <p>The pages live under <code>techcorp/</code>. Navigation is plain JavaScript: <code>showSection</code> hides every <code>.content-section</code> and shows the one you pick. There is no build step and no backend server in this repository.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Home and services</h3>
+            <p>Home shows a welcome line and <code>imgs/office.jpeg</code>. Services lists Cloud Solutions, IT Security, and Software Development.</p>
+          </article>
+          <article class="card">
+            <h3>About and branch manager</h3>
+            <p>About Us includes dummy Branch Manager details (name, email, phone, department, location) meant for tool trials in class.</p>
+          </article>
+          <article class="card">
+            <h3>Employee Portal</h3>
+            <p>A login form with username and password fields posts to <code>phishing.php</code>. That file is named in the HTML and README but is not in the repo today.</p>
+          </article>
+          <article class="card">
+            <h3>Contact and hidden data</h3>
+            <p>Contact Us is a simple form with name, email, and message fields and no <code>action</code>. A <code>sensitive-data</code> section exists in the HTML but has no nav link.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="used" aria-labelledby="used-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="used-heading">Where it's used</h2>
+        </div>
+        <div class="prose">
+          <p>Open the site locally and treat it as a practice target. The README frames it for educational demos with tools such as Burp Suite, not as a live company product.</p>
+        </div>
+        <div class="split-grid">
+          <article class="card">
+            <h3>Workshop lab</h3>
+            <p>Walk through Home, Services, About, Contact, and the Employee Portal while teaching how fake company sites look and behave.</p>
+          </article>
+          <article class="card">
+            <h3>Login form practice</h3>
+            <p>Point Burp Suite or similar tools at the Employee Portal fields to show intercept and brute-force ideas in a controlled setting.</p>
+          </article>
+          <article class="card">
+            <h3>Sensitive-data talk</h3>
+            <p>Use the Branch Manager block and the unused <code>sensitive-data</code> section to talk about what should not sit in client-side HTML.</p>
+          </article>
+          <article class="card">
+            <h3>Phishing demo setup</h3>
+            <p>The form posts to <code>phishing.php</code>. Once that endpoint is added, the same page can back a phishing-flow explanation.</p>
+          </article>
+        </div>
+        <p class="prose">The README disclaimer says the project is for education only. Do not use it against systems you do not own or have permission to test.</p>
+      </div>
+    </section>
+
+    <section class="section" id="run" aria-labelledby="run-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="run-heading">Run it locally</h2>
+        </div>
+        <div class="prose">
+          <h3>Prerequisites</h3>
+          <ul class="plain-list">
+            <li>A current web browser.</li>
+            <li>Optional: Burp Suite when you want to intercept the Employee Portal form, as the README describes.</li>
+          </ul>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Clone</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-clone" aria-label="Copy clone commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-clone">git clone https://github.com/Siddhubn/TechCorp-Cybersecurity.git
+cd TechCorp-Cybersecurity</code></pre>
+        </div>
+        <p>The README still shows a placeholder clone URL with <code>yourusername</code>. The commands above use the real repository path. If a README step disagrees with the files, follow the files: the site entry point is <code>techcorp/index.html</code>, not a root <code>index.html</code>.</p>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Open the site</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-open" aria-label="Copy open path">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-open">techcorp/index.html</code></pre>
+        </div>
+        <p>Open that file in a web browser. Styles load from <code>techcorp/style/styles.css</code>; images load from <code>techcorp/imgs/</code>. The README then says to use tools like Burp Suite against the simulated login page.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="stack-heading">Tech stack</h2>
+        </div>
+        <ul class="stack">
+          <li>
+            <strong>HTML</strong>
+            <p>Single page at <code>techcorp/index.html</code> with Home, Services, About Us, Contact Us, Employee Portal, and a hidden sensitive-data block.</p>
+          </li>
+          <li>
+            <strong>CSS</strong>
+            <p><code>techcorp/style/styles.css</code> sets layout, form styles, a blue gradient background, and a mobile media query for the nav.</p>
+          </li>
+          <li>
+            <strong>JavaScript</strong>
+            <p>Inline <code>showSection</code> toggles which <code>.content-section</code> is visible. No separate <code>.js</code> file ships with the app.</p>
+          </li>
+          <li>
+            <strong>Google Fonts</strong>
+            <p>Audiowide and Rajdhani are linked from Google Fonts in the page head. The CSS also names Orbitron for nav links.</p>
+          </li>
+          <li>
+            <strong>Images</strong>
+            <p><code>techcorp/imgs/logo.png</code> and <code>techcorp/imgs/office.jpeg</code> are the logo and home image.</p>
+          </li>
+          <li>
+            <strong>Burp Suite</strong>
+            <p>Named in the README as the tool used in class against the simulated login page. It is not bundled in the repo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="future" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="future-heading">Future scope</h2>
+        </div>
+        <div class="prose">
+          <p>These are the next steps already implied by the code and the docs, not a new product plan.</p>
+        </div>
+        <ol class="steps">
+          <li>Add the <code>phishing.php</code> endpoint the Employee Portal form and the README already mention. It is not present under <code>techcorp/</code>.</li>
+          <li>Fix the README clone URL so it points at <code>Siddhubn/TechCorp-Cybersecurity</code> instead of <code>yourusername</code>.</li>
+          <li>Align the README file tree with the real layout: the app lives in <code>techcorp/</code>, not a root <code>index.html</code>.</li>
+          <li>Wire a nav control for the <code>sensitive-data</code> section, or remove the unused block. Nothing calls <code>showSection('sensitive-data')</code>.</li>
+          <li>Add the <code>.nav-toggle</code> button the CSS expects for the mobile nav, or drop that unused rule set.</li>
+          <li>Give the Contact Us form an <code>action</code> (or clear client-side handling) so submit does something beyond the browser default.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by <a href="https://github.com/Siddhubn">Siddharth B N</a></p>
+    </div>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+      <path d="M16 8V5H4v12h3" fill="none" stroke="currentColor" stroke-width="1.75"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+  <script src="script.js"></script>
+</body>
+</html>
