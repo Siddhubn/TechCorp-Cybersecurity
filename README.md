@@ -1,6 +1,6 @@
 # TechCorp Website for Cybersecurity Workshop
 
-**Live site:** https://siddhubn.github.io/TechCorp-Cybersecurity/
+**More Clarity at :** https://siddhubn.github.io/TechCorp-Cybersecurity/
 
 This repository contains the source code for the **TechCorp** website, developed to demonstrate ethical hacking and cybersecurity concepts, including **brute-forcing**, during a workshop. 
 
